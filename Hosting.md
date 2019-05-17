@@ -12,3 +12,7 @@ See [Issue #11](https://github.com/kaiwahour/home/issues/11).
 - WikiMedia
 - Unsplash
 - imgur
+
+### Our photos
+
+Please do not track these with source control and store in GitHub; we will find places to upload/link this sort of media.
