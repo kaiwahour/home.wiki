@@ -1,5 +1,11 @@
 We want the Kaiwa Hour site to support multiple languages (especially Japanese, duh!).
 
+## Internationalization
+
+Resources: 
+
+- [Setting up Internationalization in React from Start to Finish](https://medium.freecodecamp.org/setting-up-internationalization-in-react-from-start-to-finish-6cb94a7af725)
+
 ## Alan's Implementation Sketch v0.1
 
 The React app will use English as a *default language*, stored in the top level state. 
