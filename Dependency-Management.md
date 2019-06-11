@@ -1,0 +1,1 @@
+Dependency management is done through [yarn](https://yarnpkg.com/en/). You can tell this is the case by the presence of a `yarn.lock` file in the root directory. Please use `yarn`, rather than `npm` if you need to add/remove/update dependencies.
